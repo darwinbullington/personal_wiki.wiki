@@ -4,6 +4,8 @@ Linux:
 
 [Linux Sound](Linux_Sound)
 
+[Minecraft](Minecraft)
+
 
 Windows:
 
