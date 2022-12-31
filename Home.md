@@ -1,8 +1,9 @@
 Welcome to the personal_wiki wiki!
 
 Current Timestamp for Coding Course(Current: Javascript, thank you Bro Code)
-What's next: Part 5 and 6 Type Conversion and Constants 
-Timestamp:00:25:41
+
+What's next: Part 7 and 8 Math and hypotenuse calc practice program  
+Timestamp:00:33:13
 
 Linux:
 
